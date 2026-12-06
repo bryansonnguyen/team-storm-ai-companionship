@@ -37,8 +37,8 @@ const profiles = [
   {
     topic: "Human vs AI support",
     title: "What feels supportive coming from a human companion can feel uncomfortable coming from an AI.",
-    image: "chairs.webp",
-    alt: "Two café chairs face each other across a table.",
+    image: "photos/reaching-hands.webp",
+    alt: "Two people reach toward each other, their fingertips touching against a pale background.",
     quote: "Talking about your feelings should be like a human-to-human interaction",
     credit: "P04 · P04-20",
     evidence: "P02 expected AI to be less biased than a close friend, but expected her ideal companion to be partial toward her and to express emotion",
