@@ -2,88 +2,107 @@ const profiles = [
   {
     topic: "Personal growth",
     title: "Companionship can be a means of personal growth rather than simply fulfilling a social or emotional need.",
-    image: "photos/journal.webp",
-    alt: "A person writes in an open journal filled with handwriting and drawings of fish.",
+    image: "illustrations/insight1.webp",
+    alt: "A person with glasses looks at a more confident reflection in a mirror.",
     quote: "I think I need stronger messages to help me become more confident.",
     credit: "P03 · P03-7",
     evidence: "P06 designed their companion to represent their lived experiences while also modeling greater confidence and the ability to assert “personal boundaries and needs and desires,” which they struggle to maintain when interacting with others (P06-1, P06-2).",
-    evidenceImage: "photos/evidence/aspiration-portrait.webp",
-    evidenceAlt: "Black-and-white portrait of a woman looking into the distance.",
+    evidenceImage: "illustrations/solution1.webp",
+    evidenceAlt: "A reflection reaches out of a mirror to take the person’s hand.",
     takeaway: "People design their ideal companions not only around who they currently are or what kind of emotional support they want but also around who they aspire to become.",
     emphasis: "who they aspire to become",
     recTitle: "Practice setting a boundary",
     rec: "Invite someone to rehearse a boundary with their companion, then choose words they would feel comfortable using with a friend.",
-    recImage: "recommendation-1.webp",
-    recAlt: "A hand draws a boundary around a keepsake in a notebook."
+    recImage: "illustrations/solution1.webp",
+    recAlt: "A reflection reaches out of a mirror to take the person’s hand."
   },
   {
     topic: "Emotional support",
     title: "People seek AI companionship not because they lack meaningful relationships but because the amount of emotional support they need exceeds the quantity or quality of the friends they have.",
-    image: "photos/embrace.webp",
-    alt: "Two people hold each other in a close embrace.",
+    image: "illustrations/insight2.webp",
+    alt: "A scale balances a group of people against a bandaged heart.",
     quote: "available 24-7 when I do need emotional support",
     prompt: "Why P09 turned to Gemini",
     credit: "P09 · P09-4, P09-8",
     evidence: "P07 holds back from sharing her problems with her close friends to avoid “burdening” them (P07-8, P07-10). She describes AI and her ideal companion as a safe space to share “stuff I wouldn’t share with my actual friends” (P07-22), not a replacement for them (P07-11).",
-    evidenceImage: "photos/evidence/burden-sculpture.webp",
-    evidenceAlt: "A sculpture of a figure carrying several other figures on its shoulders.",
+    evidenceImage: "illustrations/solution2.webp",
+    evidenceAlt: "A person speaks to a group through a megaphone labeled AI.",
     takeaway: "AI provides a supplementary space where users can prioritize their own emotional needs without worrying about overstepping others’ boundaries, being judged by them, or disappointing them.",
     emphasis: "without worrying about overstepping others’ boundaries",
     recTitle: "Make it easier to reach out",
     rec: "After someone talks through a problem, offer to help them ask a friend if they have time to listen.",
-    recImage: "recommendation-2.webp",
-    recAlt: "Two folded paper cards face each other, each showing a speech bubble."
+    recImage: "illustrations/solution2.webp",
+    recAlt: "A person speaks to a group through a megaphone labeled AI."
   },
   {
     topic: "Human vs AI support",
     title: "What feels supportive coming from a human companion can feel uncomfortable coming from an AI.",
-    image: "photos/reaching-hands.webp",
-    alt: "Two people reach toward each other, their fingertips touching against a pale background.",
+    image: "illustrations/insight3.webp",
+    alt: "A person recoils as a robot with human hair waves.",
     quote: "Talking about your feelings should be like a human-to-human interaction",
     credit: "P04 · P04-20",
     evidence: "P02 expected AI to be less biased than a close friend, but expected her ideal companion to be partial toward her and to express emotion",
-    evidenceImage: "recommendation-3.webp",
-    evidenceAlt: "Two buttons, one marked with an ear and the other with a light bulb.",
+    evidenceImage: "illustrations/solution3.webp",
+    evidenceAlt: "A person runs toward a group of people who are talking.",
     takeaway: "People apply different standards and have different mental models for what AI should do and what a companion should be.",
     emphasis: "what AI should do and what a companion should be",
     recTitle: "Let people choose the role",
     rec: "Give the person a choice about what they want in that moment. They might want someone to listen, offer reassurance, or suggest another perspective.",
-    recImage: "recommendation-3.webp",
-    recAlt: "Two buttons, one marked with an ear and the other with a light bulb."
+    recImage: "illustrations/solution3.webp",
+    recAlt: "A person runs toward a group of people who are talking."
   },
   {
     topic: "Quiet company",
     title: "People want to feel like their companion is there with them, but what creates that feeling depends on what they need from it.",
-    image: "photos/cat-in-arms.webp",
-    alt: "A cat looks out from the arms of a person holding it close.",
+    image: "illustrations/insight4.webp",
+    alt: "A person reads beside a smiling robot at a table.",
     observation: "P08 imagined a cat and said being able to see and touch it was essential to feeling supported",
     credit: "Team Storm",
     evidence: "P02 thought hearing a voice would make an AI companion feel more believable",
-    evidenceImage: "photos/evidence/telephone-booth.webp",
-    evidenceAlt: "A person holds a green receiver to their ear inside a telephone booth.",
+    evidenceImage: "illustrations/solution4.webp",
+    evidenceAlt: "Two people share a park bench, one reading and the other listening through headphones.",
     takeaway: "An AI companion should help users feel supported even when they have nothing to say.",
     emphasis: "supported even when they have nothing to say",
     recTitle: "Offer quiet company",
     rec: "Let someone invite a companion to stay while they cook or study. Give them the choice to hear a familiar voice or share the time in silence.",
-    recImage: "recommendation-5.webp",
-    recAlt: "A hand rests on a face-down phone beside a cup of tea."
+    recImage: "illustrations/solution4.webp",
+    recAlt: "Two people share a park bench, one reading and the other listening through headphones."
   },
   {
     topic: "The flow of information",
     title: "What makes AI feel more loyal to the user than a human friend is not just sycophancy but how the user perceives the flow of information.",
-    image: "photos/phone.webp",
-    alt: "A person looks at a brightly lit phone screen.",
+    image: "illustrations/insight5.webp",
+    alt: "Arrows trace how information travels through a group of friends and through a robot.",
     quote: "I don’t think this kind of information would get back to me in any way that’s super negative… How would this harm me in any way?",
     credit: "P03",
     evidence: "P04 “There’s oftentimes like certain things that are not safe topics to talk about, right? …If it’s a part of my life that no one has entered, then maybe AI is the only safe space. …For example, if I’m having a fallout with another friend, like I’m not going to turn to our third friend mutual.”",
-    evidenceImage: "photos/evidence/safe-space.webp",
-    evidenceAlt: "A painted patch of pavement reads “This is a safe space.”",
+    evidenceImage: "illustrations/solution5.webp",
+    evidenceAlt: "A figure with a magnifying glass looks inside a robot as it communicates with a person.",
     takeaway: "Both humans and AI exist in networked ecosystems, but while human friends transmit information both to and from their network and the user, the user perceives AI as only conducting information from the internet and to the user. It does not occur to the user that AI companies can access their chats at any time, or if it does, they undervalue this risk.",
     emphasis: "the user perceives AI as only conducting information from the internet and to the user",
     recTitle: "Show who can access a conversation",
     rec: "Before someone shares a sensitive story, explain who can access the chat, how long it is kept, and what the person can delete.",
-    recImage: "recommendation-4.webp",
-    recAlt: "A voice recorder sits among personal photographs."
+    recImage: "illustrations/solution5.webp",
+    recAlt: "A figure with a magnifying glass looks inside a robot as it communicates with a person."
+  },
+  {
+    topic: "Perspective and validation",
+    title: "When seeking advice about navigating interpersonal conflicts, users want both an understanding of inaccessible others and validation of their own desires or confirmation of their own interpretation.",
+    image: "illustrations/insight6.webp",
+    alt: "A person stands between an exposed brain and a red heart.",
+    quote: "It kept trying to ask me questions to go dig deeper and deeper. And I think I really fell into that, just kind of keep going on and on...letting my anxiety and everything grow",
+    credit: "P06 · P06-9",
+    evidence: [
+      "P06 wanted ChatGPT to confirm that their crush liked them back (P06-6) but also genuinely wanted to know how to interpret their crush’s signals. They later recognized that Chat’s constant follow-up questions were making them more anxious about the situation: “It kept trying to ask me questions to go dig deeper and deeper. And I think I really fell into that, just kind of keep going on and on...letting my anxiety and everything grow” (P06-9).",
+      "P09 used Gemini to understand her ex’s thought process after their breakup, which she claimed made her feel better (P09-7), but she also hoped that it would tell her to go talk to him, even though he had specifically told her not to contact him again (P09-33). Ultimately, Gemini “validated everyone else’s statement” that she should hold back, which she was begrudging to accept (P09-34).",
+      "P07 told Claude first about a romantic conflict and only told her friends about it a month later because she feared that her friends would tell her to leave her partner: “I don't directly go and yap to my friends...because of course my friends are just gonna say, ‘Oh, don't stay with this person...’” (P07-14).",
+      "P05 wanted Claude to tell him whether or not his crush liked him back because feedback from his friends had been mixed (P05-14). He suspected that his interest in his crush was more indicative of his attachment issues than anything else and hoped that Claude would confirm that, but instead it told him to confess his feelings to her immediately, which he dismissed as bad advice (P05-15, P05-19, P05-21)."
+    ],
+    takeaway: "The tension between these two often-opposing desires leads them to seek AI instead of human connection, even when responses from AI are unsatisfactory.",
+    emphasis: "seek AI instead of human connection",
+    recTitle: "Ask what kind of support would help",
+    rec: "Offer a choice between emotional validation, constructive feedback, and guided self-reflection. Test which approaches help people manage their emotions and feel ready to reach out to someone.",
+    recPrompt: "What would help right now?"
   }
 ];
 const $ = id => document.getElementById(id);
@@ -138,9 +157,21 @@ function select(i, jump = false) {
   $("observation").hidden = !p.observation;
   $("observation").textContent = p.observation || "";
   $("quote-credit").textContent = p.credit;
-  $("story-picture").src = p.evidenceImage;
-  $("story-picture").alt = p.evidenceAlt;
-  $("story-text").textContent = p.evidence;
+  const picture = $("story-picture");
+  picture.hidden = !p.evidenceImage;
+  if (p.evidenceImage) {
+    picture.src = p.evidenceImage;
+    picture.alt = p.evidenceAlt;
+  } else {
+    picture.removeAttribute("src");
+    picture.alt = "";
+  }
+  const passages = Array.isArray(p.evidence) ? p.evidence : [p.evidence];
+  $("story-text").replaceChildren(...passages.map(passage => {
+    const paragraph = document.createElement("p");
+    paragraph.textContent = passage;
+    return paragraph;
+  }));
   renderTakeaway(p.takeaway, p.emphasis);
   Array.from($("index").children).forEach((b,j) => {
     b.classList.toggle("active", j === i);
@@ -157,8 +188,17 @@ function openMatch() {
   $("match-label").textContent = "Insight " + number(current) + " · Your match";
   $("match-photo").src = p.image;
   $("match-photo").alt = p.alt;
-  $("rec-photo").src = p.recImage;
-  $("rec-photo").alt = p.recAlt;
+  const recPhoto = $("rec-photo");
+  recPhoto.hidden = !p.recImage;
+  if (p.recImage) {
+    recPhoto.src = p.recImage;
+    recPhoto.alt = p.recAlt;
+  } else {
+    recPhoto.removeAttribute("src");
+    recPhoto.alt = "";
+  }
+  $("rec-prompt").hidden = !p.recPrompt;
+  $("rec-prompt").textContent = p.recPrompt || "";
   $("matched-name").textContent = p.topic;
   $("rec-title").textContent = p.recTitle;
   $("rec-copy").textContent = p.rec;

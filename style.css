@@ -97,3 +97,22 @@
   .companion-example figcaption h3 { font-size: 1.4rem; }
 }
 @media (max-width: 380px) { .companion-grid { grid-template-columns: 1fr; } }
+
+/* Keep the complete illustrations visible in the poster’s image frames. */
+.cover-profile > img, .photo-wrap > img, .pair-item img {
+  object-fit: contain;
+  background: #f6f3ea;
+}
+#story-text p + p { margin-top: 1em; }
+#rec-prompt:not([hidden]) {
+  display: grid;
+  place-items: center;
+  aspect-ratio: 1.14;
+  box-sizing: border-box;
+  padding: 12px;
+  border-radius: 6px;
+  background: #eee5ee;
+  color: var(--plum);
+  font: 600 clamp(16px, 2vw, 22px)/1.15 Georgia, serif;
+  text-align: center;
+}
