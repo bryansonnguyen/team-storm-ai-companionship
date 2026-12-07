@@ -107,4 +107,12 @@
 #weekend-prompt h3 { margin: 0; }
 #weekend-prompt p { margin: .8em 0; }
 #weekend-prompt ol { margin: 1em 0 0; padding-inline-start: 1.5em; }
-#design-direction .body-copy { max-width: 60ch; margin: 0; }
+#design-direction { text-align: center; }
+#design-direction .body-copy {
+  max-width: 52ch;
+  margin: clamp(18px, 2vw, 28px) auto 0;
+  color: var(--ink);
+  font-size: clamp(1.2rem, 1rem + .85vw, 1.7rem);
+  line-height: 1.45;
+  text-wrap: balance;
+}
