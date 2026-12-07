@@ -11,8 +11,8 @@ const profiles = [
     evidenceAlt: "A reflection reaches out of a mirror to take the person’s hand.",
     takeaway: "People design their ideal companions not only around who they currently are or what kind of emotional support they want but also around who they aspire to become.",
     emphasis: "who they aspire to become",
-    recTitle: "Practice setting a boundary",
-    rec: "Invite someone to rehearse a boundary with their companion, then choose words they would feel comfortable using with a friend.",
+    recTitle: "Build confidence beyond the chat",
+    rec: "Companions designed to ease loneliness may also encourage dependence. A companion could help someone practice a quality they value, such as the confidence to set a boundary, until they can use it on their own.",
     recImage: "illustrations/solution1.webp",
     recAlt: "A reflection reaches out of a mirror to take the person’s hand."
   },
@@ -29,8 +29,8 @@ const profiles = [
     evidenceAlt: "A person speaks to a group through a megaphone labeled AI.",
     takeaway: "AI provides a supplementary space where users can prioritize their own emotional needs without worrying about overstepping others’ boundaries, being judged by them, or disappointing them.",
     emphasis: "without worrying about overstepping others’ boundaries",
-    recTitle: "Make it easier to reach out",
-    rec: "After someone talks through a problem, offer to help them ask a friend if they have time to listen.",
+    recTitle: "Help people ask their friends for support",
+    rec: "An AI companion can offer an additional emotional outlet alongside existing friendships. It could also help someone find the words to tell a friend what kind of support they need.",
     recImage: "illustrations/solution2.webp",
     recAlt: "A person speaks to a group through a megaphone labeled AI."
   },
@@ -46,8 +46,8 @@ const profiles = [
     evidenceAlt: "A person runs toward a group of people who are talking.",
     takeaway: "People apply different standards and have different mental models for what AI should do and what a companion should be.",
     emphasis: "what AI should do and what a companion should be",
-    recTitle: "Let people choose the role",
-    rec: "Give the person a choice about what they want in that moment. They might want someone to listen, offer reassurance, or suggest another perspective.",
+    recTitle: "Let people choose the companion’s role",
+    rec: "Reassurance can feel comforting from a friend and like automatic agreement from AI. Give people a way to choose the role they want in that moment, whether they need someone to listen or offer another perspective.",
     recImage: "illustrations/solution3.webp",
     recAlt: "A person runs toward a group of people who are talking."
   },
@@ -63,8 +63,8 @@ const profiles = [
     evidenceAlt: "Two people share a park bench, one reading and the other listening through headphones.",
     takeaway: "An AI companion should help users feel supported even when they have nothing to say.",
     emphasis: "supported even when they have nothing to say",
-    recTitle: "Offer quiet company",
-    rec: "Let someone invite a companion to stay while they cook or study. Give them the choice to hear a familiar voice or share the time in silence.",
+    recTitle: "Make room for quiet company",
+    rec: "For one participant, simply standing near a companion counted as quality time. Offering a quiet presence during everyday activities could help people feel supported even when they have nothing to say.",
     recImage: "illustrations/solution4.webp",
     recAlt: "Two people share a park bench, one reading and the other listening through headphones."
   },
@@ -80,8 +80,8 @@ const profiles = [
     evidenceAlt: "A figure with a magnifying glass looks inside a robot as it communicates with a person.",
     takeaway: "Both humans and AI exist in networked ecosystems, but while human friends transmit information both to and from their network and the user, the user perceives AI as only conducting information from the internet and to the user. It does not occur to the user that AI companies can access their chats at any time, or if it does, they undervalue this risk.",
     emphasis: "the user perceives AI as only conducting information from the internet and to the user",
-    recTitle: "Show who can access a conversation",
-    rec: "Before someone shares a sensitive story, explain who can access the chat, how long it is kept, and what the person can delete.",
+    recTitle: "Explain who could read a private chat",
+    rec: "Someone may tell an AI something they would keep from a mutual friend. Before they share a secret, explain when company employees could access the conversation and how that information could be misused or shared without their consent.",
     recImage: "illustrations/solution5.webp",
     recAlt: "A figure with a magnifying glass looks inside a robot as it communicates with a person."
   },
@@ -98,11 +98,14 @@ const profiles = [
       "P07 told Claude first about a romantic conflict and only told her friends about it a month later because she feared that her friends would tell her to leave her partner: “I don't directly go and yap to my friends...because of course my friends are just gonna say, ‘Oh, don't stay with this person...’” (P07-14).",
       "P05 wanted Claude to tell him whether or not his crush liked him back because feedback from his friends had been mixed (P05-14). He suspected that his interest in his crush was more indicative of his attachment issues than anything else and hoped that Claude would confirm that, but instead it told him to confess his feelings to her immediately, which he dismissed as bad advice (P05-15, P05-19, P05-21)."
     ],
+    evidenceImage: "illustrations/solution6.webp",
+    evidenceAlt: "A question mark appears inside a magnifying glass.",
     takeaway: "The tension between these two often-opposing desires leads them to seek AI instead of human connection, even when responses from AI are unsatisfactory.",
     emphasis: "seek AI instead of human connection",
-    recTitle: "Ask what kind of support would help",
-    rec: "Offer a choice between emotional validation, constructive feedback, and guided self-reflection. Test which approaches help people manage their emotions and feel ready to reach out to someone.",
-    recPrompt: "What would help right now?"
+    recTitle: "When does AI help people reach out?",
+    rec: "Future research could compare emotional validation, constructive feedback, and guided self-reflection. Which approaches help people manage their emotions and feel ready to seek support from another person?",
+    recImage: "illustrations/solution6.webp",
+    recAlt: "A question mark appears inside a magnifying glass."
   }
 ];
 const $ = id => document.getElementById(id);
@@ -185,22 +188,12 @@ function openMatch() {
   resetDrag();
   $("profile").hidden = true;
   $("match-screen").hidden = false;
-  $("match-label").textContent = "Insight " + number(current) + " · Your match";
+  $("match-label").textContent = "Insight " + number(current) + " · " + p.topic;
   $("match-photo").src = p.image;
   $("match-photo").alt = p.alt;
-  const recPhoto = $("rec-photo");
-  recPhoto.hidden = !p.recImage;
-  if (p.recImage) {
-    recPhoto.src = p.recImage;
-    recPhoto.alt = p.recAlt;
-  } else {
-    recPhoto.removeAttribute("src");
-    recPhoto.alt = "";
-  }
-  $("rec-prompt").hidden = !p.recPrompt;
-  $("rec-prompt").textContent = p.recPrompt || "";
-  $("matched-name").textContent = p.topic;
-  $("rec-title").textContent = p.recTitle;
+  $("rec-photo").src = p.recImage;
+  $("rec-photo").alt = p.recAlt;
+  $("match-title").textContent = p.recTitle;
   $("rec-copy").textContent = p.rec;
   focusDeck($("match-title"));
 }

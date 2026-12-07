@@ -93,7 +93,7 @@
     <a class="map-preview" href="study/synthesis/empathy-map.webp" target="_blank" rel="noopener" aria-label="Read the full empathy map in a new tab"><img src="study/synthesis/empathy-map.webp" width="2020" height="2048" loading="lazy" alt="Team Storm’s empathy map of a prospective AI companion user, showing goals, pains, gains, and other motivators alongside what people say, do, see, and hear."></a>
   </div>
 </div></section>
-<section id="findings" class="chapter wide findings"><div class="find-copy"><p class="eyebrow">The findings</p><h2>Meet the<br><em>insights.</em></h2><p class="body-copy">Swipe right to match an insight with a design recommendation. Swipe left to meet the next insight.</p><div id="index" aria-label="Choose an insight"></div></div>
+<section id="findings" class="chapter wide findings"><div class="find-copy"><p class="eyebrow">The findings</p><h2>Meet the<br><em>insights.</em></h2><p class="body-copy">Swipe right to see what each finding suggests for companion design or future research. Swipe left to meet the next insight.</p><div id="index" aria-label="Choose an insight"></div></div>
 <div class="deck-shell" id="deck-shell">
 <article class="profile" id="profile" aria-labelledby="profile-title">
 <div id="swipe-card" tabindex="0" aria-label="Insight card. Press the left arrow for the next insight or the right arrow for its match.">
@@ -102,19 +102,18 @@
 <div class="quote-block"><p class="prompt-label">Takeaway</p><p id="insight-takeaway"></p></div></div>
 <div class="profile-actions"><button id="pass">← Next insight</button><button id="match">Match this insight ♡</button></div>
 <details id="context"><summary>Behind this insight</summary>
+  <div class="quote-block"><p class="prompt-label" id="prompt-label"></p><blockquote id="words"></blockquote><p id="observation" hidden></p><p id="quote-credit"></p></div>
   <div class="story" id="meaning">
-    <div class="quote-block"><p class="prompt-label" id="prompt-label"></p><blockquote id="words"></blockquote><p id="observation" hidden></p><p id="quote-credit"></p></div>
     <div class="story-intro">
       <img id="story-picture" width="132" height="132" loading="lazy" alt="">
       <div><h4>Evidence</h4><div id="story-text"></div></div>
     </div>
-    
   </div>
 </details></article>
 <article class="match-screen" id="match-screen" aria-labelledby="match-title" hidden>
 <div class="match-inner"><p class="eyebrow" id="match-label"></p>
-<div class="match-images"><figure class="pair-item pair-insight"><img id="match-photo" alt=""><figcaption>Insight</figcaption><span aria-hidden="true">♥</span></figure><figure class="pair-item pair-rec"><img id="rec-photo" alt=""><div id="rec-prompt" hidden></div><figcaption>Design recommendation</figcaption><span aria-hidden="true">♥</span></figure></div>
-<h3 id="match-title" tabindex="-1">It’s a match!</h3><p class="matched-name" id="matched-name"></p><h4 id="rec-title"></h4><p class="rec-copy" id="rec-copy"></p>
+<div class="match-images"><figure class="pair-item pair-insight"><img id="match-photo" alt=""><figcaption>Insight</figcaption><span aria-hidden="true">♥</span></figure><figure class="pair-item pair-rec"><img id="rec-photo" alt=""><figcaption>Implication</figcaption><span aria-hidden="true">♥</span></figure></div>
+<h3 id="match-title" tabindex="-1"></h3><p class="rec-copy" id="rec-copy"></p>
 <div class="match-actions"><button id="continue">Keep swiping</button><button id="back">Revisit this insight</button></div>
 </div></article></div></section></main>
 <footer class="wide"><div class="team-credit"><strong>Team Storm · CMU Human-Computer Interaction Institute</strong><span>Amanda Cotumaccio, Bryan Son Nguyen, Nalyn Sriwattanakomen, and Yuyu Yang</span></div><a href="#top">Back to top</a></footer><div id="announce" class="sr" aria-live="polite"></div>
