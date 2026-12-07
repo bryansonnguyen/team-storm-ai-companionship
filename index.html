@@ -1,5 +1,5 @@
 <!doctype html>
-<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#482c48"><title>Understanding AI companionship · Team Storm</title><link rel="stylesheet" href="style.css"></head>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#482c48"><title>Understanding AI companionship · Team Storm</title><link rel="stylesheet" href="style.css?v=15f42e093"></head>
 <body id="top">
 <svg width="0" height="0" class="logo-palette" aria-hidden="true" focusable="false">
   <defs><filter id="storm-duotone" color-interpolation-filters="sRGB">
@@ -30,7 +30,7 @@
     <article>
       <span class="glyph" aria-hidden="true">◌</span><h3>Roleplay</h3>
       <p>Participants chose a falling-out with a friend or a difficult evaluation at work or school. Would they tell their companion? Imagining a dream weekend then let us see where the companion fit when things were going well.</p>
-      <button class="study-link" type="button" data-material="friendship" aria-haspopup="dialog">Explore the two scenarios</button>
+      <button class="study-link" type="button" data-material="friendship" aria-haspopup="dialog">Explore the roleplay scenarios</button>
     </article>
     <article>
       <span class="glyph" aria-hidden="true">✳</span><h3>Directed storytelling</h3>
@@ -102,12 +102,11 @@
 <div class="quote-block"><p class="prompt-label">Takeaway</p><p id="insight-takeaway"></p></div></div>
 <div class="profile-actions"><button id="pass">← Next insight</button><button id="match">Match this insight ♡</button></div>
 <details id="context"><summary>Behind this insight</summary>
-  <div class="quote-block"><p class="prompt-label" id="prompt-label"></p><blockquote id="words"></blockquote><p id="observation" hidden></p><p id="quote-credit"></p></div>
+  <div class="quote-block"><p class="prompt-label" id="prompt-label"></p><blockquote id="words"></blockquote><p id="quote-credit"></p></div>
   <div class="story" id="meaning">
-    <div class="story-intro">
-      <img id="story-picture" width="132" height="132" loading="lazy" alt="">
-      <div><h4>Evidence</h4><div id="story-text"></div></div>
-    </div>
+    <h4>Evidence</h4>
+    <div id="story-text"></div>
+    <p id="story-source"></p>
   </div>
 </details></article>
 <article class="match-screen" id="match-screen" aria-labelledby="match-title" hidden>
@@ -122,8 +121,22 @@
   <div class="scenario-options" id="scenario-options" role="group" aria-label="Choose a roleplay scenario" hidden>
     <button type="button" data-scenario="friendship">Falling out with a friend</button>
     <button type="button" data-scenario="feedback">Negative evaluation</button>
+    <button type="button" data-scenario="weekend">Dream Weekend</button>
   </div>
-  <figure><img id="material-image" alt=""><figcaption id="material-caption"></figcaption></figure>
+  <figure>
+    <img id="material-image" alt="">
+    <section id="weekend-prompt" aria-labelledby="weekend-title" hidden>
+      <h3 id="weekend-title">Dream Weekend</h3>
+      <p>For this scenario, imagine that you’ve had an unbelievable stroke of good fortune. A lottery drawing you never remember entering has picked you as the winner of a one-of-a-kind prize: a single, fully funded weekend with $500,000 to spend however you like.</p>
+      <p>All of your school, work, and life responsibilities have been put on hold. You can go anywhere you want, and all logistics will be taken care of instantly. You can bring anyone you want with you. The only condition is that you need to spend it all on that weekend on yourself. Any money left over will disappear at the end of the weekend.</p>
+      <ol>
+        <li>Where would you go?</li>
+        <li>What would you do?</li>
+        <li>Would you bring your companion with you? Why or why not?</li>
+      </ol>
+    </section>
+    <figcaption id="material-caption"></figcaption>
+  </figure>
 </dialog>
 <dialog id="panel" aria-labelledby="dialog-label"><div class="dialog-top"><span class="eyebrow" id="dialog-label"></span><button id="close" aria-label="Close dialog">×</button></div><div id="body"></div></dialog>
-<script src="app.js"></script></body></html>
+<script src="app.js?v=13ccdedbf"></script></body></html>
